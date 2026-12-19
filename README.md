@@ -10,6 +10,7 @@ A small controlled evaluation testing how reliably **Gemini 4 Hydrogen** extract
 
 ## Contents
 * Study report PDF (`AI_Invoice_Extraction_Study.pdf`) — methodology, group/field results, error log, ERP controls, limitations, and exact prompt:
+
 `Extract the following fields from this invoice and return them as a JSON object:
 supplier_name, supplier_gstin, invoice_number, invoice_date (as written),
 line_items (list of description, quantity, rate), tax_amount, total_amount,
