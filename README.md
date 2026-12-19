@@ -17,5 +17,7 @@ line_items (list of description, quantity, rate), tax_amount, total_amount,
 payment_terms.
 If a field is not present or unreadable, write "NOT FOUND". Do not guess.`
 
+Synthetic Data: https://mockdatafaker.com/sample/sample-invoice-data.html#cfg=eyJkb21haW4iOiJiMmIiLCJuIjo4MCwic2VlZCI6Imludm9pY2UtZGVtbyIsImFub21hbGllcyI6ZmFsc2UsInRyZW5kIjowLCJzZWFzb25hbGl0eSI6MSwibWVzc3kiOmZhbHNlfQ==
+
 ## Limitations
 Indicative only: 20 synthetic invoices, one model, one prompt, one run per file, confounded groups, and no timing/cost benchmark.
